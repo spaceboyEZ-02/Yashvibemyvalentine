@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hey Yashvi ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      font-family: 'Segoe UI', sans-serif;
+      text-align: center;
+      color: #fff;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 30px 25px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      max-width: 320px;
+    }
+    h1 {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 25px;
+    }
+    button {
+      padding: 12px 22px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      margin: 8px;
+      transition: transform 0.2s, background 0.2s;
+    }
+    .yes {
+      background: #ff4d6d;
+      color: white;
+    }
+    .yes:hover {
+      transform: scale(1.1);
+      background: #ff2e55;
+    }
+    .no {
+      background: rgba(255,255,255,0.7);
+      color: #ff4d6d;
+    }
+    #message {
+      margin-top: 20px;
+      font-size: 1.2rem;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Hey Yashvi 💖</h1>
+    <p>Every little moment feels brighter when I think of you.</p>
+    <p><strong>Will you be my Valentine? 🌹</strong></p>
+    <button class="yes" onclick="sayYes()">Yes 💕</button>
+    <button class="no" onclick="sayNo()">No 🙈</button>
+    <div id="message"></div>
+  </div>
+
+  <script>
+    function sayYes() {
+      const msg = document.getElementById('message');
+      msg.style.display = 'block';
+      msg.innerHTML = "You just made my heart skip a beat 💓<br>Can't wait to make memories with you, Yashvi ✨";
+    }
+    function sayNo() {
+      const msg = document.getElementById('message');
+      msg.style.display = 'block';
+      msg.innerHTML = "Okay... but just know, you’re still special 🌸";
+    }
+  </script>
+</body>
+</html>
